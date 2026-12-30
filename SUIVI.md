@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 00 h 31, heure de Paris.
+Mise à jour le 31 décembre 2026 à 00 h 47, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -16,9 +16,9 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Actions en cours à l’instant T
 
-- Nettoyage des anciens caches, lancé à 00 h 28 par `python batch1-clean.py` (PID 14868, environ 2 min à cette mise à jour). Inventaire `python` en parallèle (PID 5444, environ 10 min).
-- Automatisation distante en pause. Sept verrous orphelins retirés après contrôle des processus.
-- Préparation de la politique de publication et du contrôle des téléchargements anonymes.
+- 17,15 Go libres sur 25 Go requis, contre 3,85 Go au départ. Inventaire des anciens bancs par `python -I -B -X utf8 -c` (PID 5444, 25 min et PID 17736, 3 min), contrôle des dépendances par `python batch1-check-node.py` (PID 6364, 37 s).
+- Automatisation distante en pause. Sept verrous orphelins retirés.
+- Politique de préversion poussée pour revue. 35 tests sur 35 réussis. Téléchargement anonyme du tableau vérifié par SHA-256. Les installateurs restent à tester.
 
 ## Décisions ou actions attendues de Samy
 
