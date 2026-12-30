@@ -1,8 +1,8 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 00 h 23, heure de Paris.
+Mise à jour le 31 décembre 2026 à 00 h 31, heure de Paris.
 
-**Sécurité.** Renouveler immédiatement les deux mots de passe communiqués dans le chat et retirer les fichiers de secrets du dossier synchronisé. Aucun identifiant ne doit être publié ici.
+**Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
 | Produit | État | Version visée | Tag prévu | Téléchargement public | SHA-256 vérifié après téléchargement | Parcours en vrais clics réussis |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -16,13 +16,13 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Actions en cours à l’instant T
 
-- Inventaire de l’espace local pour préparer la compilation Android. Aucun téléchargement client disponible.
+- Nettoyage des anciens caches, lancé à 00 h 28 par `python batch1-clean.py` (PID 14868, environ 2 min à cette mise à jour). Inventaire `python` en parallèle (PID 5444, environ 10 min).
 - Automatisation distante en pause. Sept verrous orphelins retirés après contrôle des processus.
 - Préparation de la politique de publication et du contrôle des téléchargements anonymes.
 
 ## Décisions ou actions attendues de Samy
 
-- Appliquer la consigne de sécurité ci-dessus. Aucune connexion à une boîte réelle n’est nécessaire pour ce lot.
+- Aucune intervention requise pour le démarrage de la recette Android sur émulateur.
 
 ## Backlog post-livraison
 
