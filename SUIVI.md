@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 01 h 23, heure de Paris.
+Mise à jour le 31 décembre 2026 à 01 h 36, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -16,9 +16,10 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Actions en cours à l’instant T
 
-- `batch1-build-mobile.ps1` (PID 21248, 5 min 10 s). Répertoire JNI manquant corrigé dans le script de fabrication. Bibliothèque Whisper x86_64 compilée et copiée. ARM64 en cours.
-- Démarrage de l’émulateur neuf Android 35 x86_64 confirmé en 143,4 s, puis arrêt pour réserver la mémoire au compilateur. Profil d’essai privé créé.
-- `python -m legal_link.ingress` (PID de lancement 23112, 33 s). Démarrage de la passerelle. VPN, certificat et SSO à vérifier depuis le mobile.
+- `batch1-build-mobile.ps1` (PID 21248, 17 min 30 s). Whisper compilé sur les deux architectures. Compilation de llama.cpp x86_64 en cours. Modèle vocal et ressources OCR contrôlés.
+- Émulateur neuf Android 35 x86_64 démarré en 143,4 s, puis éteint pour libérer la mémoire.
+- `python -m legal_link.ingress` (PID de lancement 23112, 13 min). Le relais local accepte le certificat d’essai et refuse l’accès sans certificat.
+- Services isolés de recette démarrés en 132,2 s puis refermés. HTTPS vérifié pour le SSO et le relais. Aucun essai de connexion depuis le téléphone à ce stade.
 - 35 contrôles de publication réussis sur 35. Téléchargement anonyme du tableau vérifié par SHA-256. Aucun APK publié.
 
 ## Décisions ou actions attendues de Samy
