@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 09 h 27, heure de Paris.
+Mise à jour le 31 décembre 2026 à 09 h 48, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -26,8 +26,9 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 - Le paquet initial omettait les dépendances des pilotes de navigation. Après correction, le SDK MCP, Playwright et Puppeteer se chargent depuis le paquet. Le contrôle des 79 fichiers et des 84 dépendances de la passerelle a réussi. Le premier essai interrompu reste exclu des livrables.
 - Reprise ERP avec affichage HT, TVA et TTC sur les bons et les factures. Le typage et les 28 tests de montants passent. Après exclusion des fichiers d’essai de Python, les 14 864 fichiers livrables sont vérifiés.
-- Installateur Inno x64 non signé, 749 734 100 octets, SHA-256 `ea526db31e03101a1e08b7df37b5962f20b7d40e5e98a12d4498a8ad05cae958` vérifié sur les deux postes. Les droits de la copie locale sont contrôlés, le compte standard est isolé des sources.
-- `batch1-recetteisolation5.py` (PID 2604, 2 min) attend le lancement interactif du test sur le 32 Go jusqu’à 9 h 46. Retrait automatique de la restriction de lecture à la fin de l’essai ou à l’expiration de la fenêtre.
+- Installateur Inno x64 non signé, 749 734 100 octets, SHA-256 `ea526db31e03101a1e08b7df37b5962f20b7d40e5e98a12d4498a8ad05cae958` vérifié sur les deux postes. Le kit du compte standard est en lecture seule.
+- Les contrôles de réparation, de relecture de la facture et de désinstallation sont versionnés. Le test après téléchargement refuse une preuve d’un autre produit ou un fichier modifié. Aucun de ces parcours n’est encore validé sur le bureau Windows.
+- Dernier essai du 32 Go terminé à 9 h 47. Le compte standard existe. Aucun lancement de l’assistant enregistré. La restriction temporaire d’accès aux sources a été retirée et les règles d’accès vérifiées. Aucune commande de recette en cours.
 
 ## Accès distant Tailscale PC 32 Go
 
@@ -35,6 +36,7 @@ En attente PC 32 Go / téléphone. Tailscale installé, service actif, connexion
 
 ## Décisions ou actions attendues de Samy
 
+- Sur le 32 Go, ouvrir la session de recette en conservant la session habituelle ouverte. Signaler quand le bureau est visible avant de relancer le contrôle.
 - Pour le test distant, connecter Tailscale sur le PC 32 Go puis activer le VPN sur le téléphone avec le même compte. Aucun secret à transmettre.
 
 ## Backlog post-livraison
