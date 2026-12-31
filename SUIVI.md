@@ -1,13 +1,13 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 21 h 27, heure de Paris.
+Mise à jour le 31 décembre 2026 à 21 h 47, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
 | Produit | État | Version visée | Tag prévu | Téléchargement public | SHA-256 vérifié après téléchargement | Parcours en vrais clics réussis |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1. Legal Link Mobile | Publié | 0.2.10 | [legallink-v0.2.10-rc1](https://github.com/jeanneretsamy-ux/actelyo-releases/releases/tag/legallink-v0.2.10-rc1) | [Télécharger l’APK](https://github.com/jeanneretsamy-ux/actelyo-releases/releases/download/legallink-v0.2.10-rc1/Legal-Link-Actelyo-Mobile-0.2.10-rc1-android.apk) | Oui | 5/5 |
-| 2. Actelyo ERP | En cours | 1.8.6 | erp-v1.8.6-rc1 | Aucun | Non | 3/7 |
+| 2. Actelyo ERP | En cours | 1.8.6 | erp-v1.8.6-rc1 | Aucun | Non | 2/7 |
 | 3. Actelyo Law Harness | En cours | 2026.12.1 | law-v2026.12.1-rc1 | Aucun | Non | 0/6 |
 | 4. Actelyo LLM Studio | En cours | 3.0.44 | studio-v3.0.44-rc1 | Aucun | Non | 0/5 |
 | 5. Actelyo RAG Desktop | En cours | 1.0.30-rc1 | rag-v1.0.7-rc1¹ | Aucun | Non | 0/5 |
@@ -21,10 +21,10 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - La relecture du message depuis le serveur est validée. La synthèse a ajouté une information absente du texte. La transcription et le RAG étaient indisponibles. Le téléphone physique reste à tester.
 - Après téléchargement, 24 étapes de réinstallation et 26 étapes de création, import et recherche hors connexion ont réussi sur l’APK public.
 - **ERP 1.8.6-rc1**. Installateur non signé de 749 734 100 octets, SHA-256 `ea526db31e03101a1e08b7df37b5962f20b7d40e5e98a12d4498a8ad05cae958` identique sur les deux postes. Installation isolée, menu Démarrer et mode local validés.
-- Une fiche client, deux dossiers. Le compteur est passé de 0 à 1 puis 2. Après fermeture par la croix, aucun processus après 15 s. Les deux références sont toujours liées au même client à la relance. Les droits du compte de recette ont été rétablis à l’identique. Relecture croisée de quatre archives réussie, 92 fichiers dont 47 captures et 34 journaux.
-- Le test de facturation a échoué en lisant la liste « Dossier financier », avant toute saisie de montant. Le pilote attend désormais deux lectures stables. Sur le poste local, la création passe par un bon à facturer. Ce chemin diffère de « Nouvelle facture » sur le Web. Les réglages IA, le PDF, le paiement et la réparation restent à contrôler. Aucune activation demandée à ce stade.
-- Les deux contrôles FINANCES se sont terminés sans modifier les droits. Le premier a expiré sans demande unique. Le second a trouvé le profil de recette déchargé. Dernier signal du lanceur à 19 h 50 min 31. Le poste de recette est injoignable après le redémarrage du poste principal. Deux signaux récents du même processus et une demande unique sont nécessaires pour reprendre.
-- **Law Harness 223**. Python embarqué a réussi quatre démarrages à deux emplacements. Le contrôle PDF distingue les loyers et rejette un accès révoqué. Les 127 259 fichiers de l’image sont vérifiés. Les deux premiers assemblages se sont arrêtés sur la limite de durée puis sur l’espace disque. Windows s’est arrêté pendant la troisième tentative. Les volumes interrompus sont conservés à part. Reprise locale à 21 h 25 min 46 (batch1-law-build-local.py --retry-reboot, PID 5308 depuis 1 min), avec vérification du même inventaire avant compilation. Aucun essai Windows de Law validé.
+- Sur le premier installateur, une fiche client et deux dossiers ont été créés. Le compteur est passé de 0 à 1 puis 2. Après fermeture par la croix, aucun processus après 15 s. Les deux références sont toujours liées au même client à la relance. Les droits du compte de recette ont été rétablis à l’identique. Relecture croisée de quatre archives réussie, 92 fichiers dont 47 captures et 34 journaux. Le troisième parcours reste à refaire car il manque la preuve de l’ouverture de la fiche avant la création des dossiers.
+- Le test de facturation s’est arrêté avant la saisie de montant. L’ancien pilote passait par des frais refacturables. Les sources corrigées prévoient l’ouverture de la fiche et le bouton « Nouvelle facture » en local avec quantité, prix et TVA. Le moteur a réussi 19 contrôles techniques. La nouvelle compilation, les clics, les réglages IA, le PDF, le paiement et la réparation restent à contrôler. Aucune activation demandée sur la première installation.
+- Les deux contrôles FINANCES se sont terminés sans modifier les droits. Le premier a expiré sans demande unique. Le second a trouvé le profil de recette déchargé. Dernier signal du lanceur à 19 h 50 min 31. Le partage répond de nouveau, le lanceur ne confirme pas son activité. Ne pas relancer l’ancien test.
+- **Law Harness 223**. Python embarqué a réussi quatre démarrages à deux emplacements. Le contrôle PDF distingue les loyers et rejette un accès révoqué. Les 127 259 fichiers de l’image sont vérifiés. Les deux premiers assemblages se sont arrêtés sur la limite de durée puis sur l’espace disque. Windows s’est arrêté pendant la troisième tentative. Les volumes interrompus sont conservés à part. Reprise locale à 21 h 25 min 46 (batch1-law-build-local.py --retry-reboot, PID 5308 depuis 21 min). 97 500 fichiers relus avant compression. Aucun essai Windows de Law validé.
 - La revue des mandats reste bloquée entre deux comptes Windows. Les demandes sont stockées par profil. Le réviseur ne reçoit rien et la révocation de l’avis ne retire pas l’accès au dossier. Les cinq pilotes restent à exécuter sur l’application installée.
 - **Studio 3.0.44-rc1**. 358 tests techniques réussis. L’installateur non signé de 208 002 297 octets est disponible sur le 32 Go. SHA-256 `4d28dd9bac7f7829e49b520f002a67de1d85e29cd75fd07fd48c3733a0aef1b7`. Huit fichiers de test corrigés et vérifiés sur la branche privée. Le contrôle des processus est limité à la session de recette. Kit vérifié localement avec le GGUF de 491 Mo. Installation, réponse IA et migration depuis la 3.0.39 restent à tester.
 - **RAG**. 47 tests ciblés réussis. Interface, services, 64 fichiers natifs et client Prisma préparés. Le moteur Python autonome a passé la relecture des 23 716 fichiers. L’assemblage s’est arrêté à 808 s pour protéger le disque. Les fichiers temporaires incomplets ont été retirés. Nouvelle fabrication prévue après Law. Les deux pilotes et cinq pièces de recette ont passé les contrôles statiques. L’indexation E5 et la recherche après relance restent à tester.
@@ -36,7 +36,7 @@ En attente PC 32 Go / téléphone. IP Tailscale du PC vérifiée `100.91.34.62`.
 
 ## Décisions ou actions attendues de Samy
 
-- Vérifier sur la session habituelle du 32 Go si la tâche du lanceur est active et garder les deux sessions ouvertes. Attendre le signal avant le prochain test de facturation.
+- Vérifier sur la session habituelle du 32 Go si la tâche du lanceur est active et garder les deux sessions ouvertes. Attendre le nouveau kit ERP avant le prochain essai.
 - Law, privilégier la revue de mandat via le serveur du cabinet pour séparer les deux comptes Windows. Cette correction reste à arbitrer avant publication.
 - Pour le test distant, activer Tailscale sur le téléphone avec le même compte que le 32 Go. Aucun secret à transmettre.
 
