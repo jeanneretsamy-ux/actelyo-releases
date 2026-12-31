@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 05 h 50, heure de Paris.
+Mise à jour le 31 décembre 2026 à 06 h 08, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -20,7 +20,8 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - Création d’un dossier et import d’un document fictif par le sélecteur Android. Après retrait de l’original, la recherche a retrouvé le texte dans la copie chiffrée, puis de nouveau après arrêt complet et relance par l’icône.
 - Import par le sélecteur Android, suppression de la copie temporaire, validation du tunnel WireGuard et du certificat, puis connexion à Keycloak avec retour vérifié dans l’application. Les saisies d’identité sont exclues des vidéos.
 - Le texte saisi est revenu à l’identique après changement d’onglet et actualisation depuis le cabinet. Le modèle a ajouté un détail absent du message. La synthèse reste à qualifier. Aucune action déléguée.
-- `gradlew.bat :app:assembleUniversalRelease` (Java PID 880 et 3152, 24 s) pour l’essai de mise à jour. `batch1-review-media.py` (PID 24068, 12 s) contrôle les captures et vidéos. Aucun APK publié.
+- Paquet de mise à jour compilé et vérifié. Au premier essai, le document a été retrouvé mais le bouton de navigation était hors écran. Cet essai incomplet est conservé.
+- `android_taps.py --phase prepare-upgrade` (PID 396, 3 min) recrée le dossier et importe le profil pour rejouer la mise à jour. `batch1-qa-transport.py` (PID 29636, 9 min) assure la liaison avec le cabinet de test isolé. Aucun APK publié.
 
 ## Accès distant Tailscale PC 32 Go
 
