@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 09 h 18, heure de Paris.
+Mise à jour le 31 décembre 2026 à 09 h 27, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -22,11 +22,12 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - Après téléchargement, 24 étapes de réinstallation et 26 étapes de création, import et recherche hors connexion ont réussi sur l’APK public.
 - ERP, préparation de la version 1.8.6-rc1. La branche privée est synchronisée. Les 2 247 empreintes du pilote, le graphe contractuel, les fichiers de reconnaissance vocale et les huit scripts de la passerelle sont vérifiés.
 - Premier arrêt de sécurité avant l’assemblage. Les 54 références de travail privées sont exclues de la copie de fabrication. Les originaux restent conservés dans le dépôt privé.
-- Compilation corrigée pour le lecteur PDF et les types de la licence. Les 43 tests techniques passent, ainsi que les deux contrôles TypeScript. Le poste de recette confirme un compte standard. L’isolation et les essais sur l’EXE restent à établir.
+- Compilation corrigée pour le lecteur PDF et les types de la licence. Les 43 tests techniques passent, ainsi que les deux contrôles TypeScript. Le poste de recette confirme un compte standard. Les essais sur l’EXE restent à établir.
 
 - Le paquet initial omettait les dépendances des pilotes de navigation. Après correction, le SDK MCP, Playwright et Puppeteer se chargent depuis le paquet. Le contrôle des 79 fichiers et des 84 dépendances de la passerelle a réussi. Le premier essai interrompu reste exclu des livrables.
-- Reprise ERP avec affichage HT, TVA et TTC sur les bons et les factures. Le typage et les 28 tests de montants passent. Après exclusion des certificats d’essai de Python, les 14 864 fichiers livrables sont vérifiés. Les deux marqueurs de format restants sont du texte de programme.
-- Installateur Inno x64 non signé, 749 734 100 octets, SHA-256 `ea526db31e03101a1e08b7df37b5962f20b7d40e5e98a12d4498a8ad05cae958`. `batch1-erp-transfer5.py` (PID 27812, 52 s, limite 12 min) le copie sur le 32 Go. Les dix fichiers du kit de recette y sont vérifiés. L’installation et les contrôles en session standard restent à effectuer.
+- Reprise ERP avec affichage HT, TVA et TTC sur les bons et les factures. Le typage et les 28 tests de montants passent. Après exclusion des fichiers d’essai de Python, les 14 864 fichiers livrables sont vérifiés.
+- Installateur Inno x64 non signé, 749 734 100 octets, SHA-256 `ea526db31e03101a1e08b7df37b5962f20b7d40e5e98a12d4498a8ad05cae958` vérifié sur les deux postes. Les droits de la copie locale sont contrôlés, le compte standard est isolé des sources.
+- `batch1-recetteisolation5.py` (PID 2604, 2 min) attend le lancement interactif du test sur le 32 Go jusqu’à 9 h 46. Retrait automatique de la restriction de lecture à la fin de l’essai ou à l’expiration de la fenêtre.
 
 ## Accès distant Tailscale PC 32 Go
 
