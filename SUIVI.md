@@ -1,13 +1,13 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 06 h 20, heure de Paris.
+Mise à jour le 31 décembre 2026 à 06 h 32, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
 | Produit | État | Version visée | Tag prévu | Téléchargement public | SHA-256 vérifié après téléchargement | Parcours en vrais clics réussis |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1. Legal Link Mobile | Publié | 0.2.10 | [legallink-v0.2.10-rc1](https://github.com/jeanneretsamy-ux/actelyo-releases/releases/tag/legallink-v0.2.10-rc1) | [Télécharger l’APK](https://github.com/jeanneretsamy-ux/actelyo-releases/releases/download/legallink-v0.2.10-rc1/Legal-Link-Actelyo-Mobile-0.2.10-rc1-android.apk) | Oui | 5/5 |
-| 2. Actelyo ERP | En attente | 1.8.6 | erp-v1.8.6-rc1 | Aucun | Non | 0/7 |
+| 2. Link Mobile | En cours | 1.8.6 | erp-v1.8.6-rc1 | Aucun | Non | 0/7 |
 | 3. Actelyo Law Harness | En attente | 2026.12.1 | law-v2026.12.1-rc1 | Aucun | Non | 0/6 |
 | 4. Actelyo LLM Studio | En attente | 3.0.44 | studio-v3.0.44-rc1 | Aucun | Non | 0/5 |
 | 5. Actelyo RAG Desktop | En attente | 1.0.7 | rag-v1.0.7-rc1 | Aucun | Non | 0/5 |
@@ -19,7 +19,8 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - Android 35 sur émulateur, préversion 0.2.10-rc1. Les cinq parcours locaux ont réussi. L’essai de mise à jour a retrouvé le document après installation par-dessus et le certificat après relance. La réinstallation propre a retrouvé un coffre vide.
 - Les cinq fichiers publics ont été récupérés sans connexion, HTTP 200 et SHA-256 conformes. APK `d0754ab9884aa24b10655f98b29e125107617fd53f453b2652edb76eb419b4cb`. Le [rapport](https://github.com/jeanneretsamy-ux/actelyo-releases/releases/download/legallink-v0.2.10-rc1/QA-Report.json) couvre 214 étapes, 135 captures et 30 vidéos.
 - La relecture du message depuis le serveur est validée. La synthèse a ajouté une information absente du texte. La transcription et le RAG étaient indisponibles. Le téléphone physique reste à tester.
-- `android_taps.py --phase fresh` (PID 25844, 27 s) réinstalle le fichier téléchargé sur `ActelyoQA35` et vérifie son ouverture. Recherche à rejouer ensuite.
+- Après téléchargement, 24 étapes de réinstallation et 26 étapes de création, import et recherche hors connexion ont réussi sur l’APK public.
+- ERP, préparation de l’installateur Inno Setup et de l’environnement Windows isolé. Branche privée synchronisée. Aucun test de l’installateur revendiqué à ce stade. Aucune commande longue en cours.
 
 ## Accès distant Tailscale PC 32 Go
 
