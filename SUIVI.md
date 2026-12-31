@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 03 h 38, heure de Paris.
+Mise à jour le 31 décembre 2026 à 03 h 58, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -16,10 +16,9 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Actions en cours à l’instant T
 
-- `batch1-build-apk.ps1` (PID 20612, 12 min). Reprise avec le menu Dossiers et 768 Mio de mémoire de classes Java. Contrôle lintVital maintenu.
-- Nouvelle bibliothèque x86_64 compilée en 8 min 38 s, interface vérifiée. `rustc` ARM64 (PID 28076, 15 s) en cours sur le client. Les 132 tests préalables ont de nouveau réussi.
-- Premier assemblage interrompu pendant `lintVitalAnalyzeRelease` par `OutOfMemoryError: Metaspace` à 384 Mio. Journal conservé. Aucun APK publié.
-- Tunnel WireGuard de test établi lors du contrôle préalable. 35 contrôles de publication réussis.
+- `batch1-build-apk.ps1` (PID 20768, démarré à 03 h 58, moins de 1 min). Reconstruction des deux architectures après correction des règles JNI et des chemins de compilation.
+- Première version installée et contrôlée par empreinte. Le tap sur l’icône a provoqué un plantage. R8 a renommé RustWebView. Le nouveau contrôle du paquet défectueux détecte bien trois classes manquantes.
+- La relance et les cinq parcours restent à valider sur la nouvelle version. Aucun APK publié.
 
 ## Accès distant Tailscale PC 32 Go
 
