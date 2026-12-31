@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 03 h 58, heure de Paris.
+Mise à jour le 31 décembre 2026 à 04 h 01, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -16,17 +16,17 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Actions en cours à l’instant T
 
-- `batch1-build-apk.ps1` (PID 20768, démarré à 03 h 58, moins de 1 min). Reconstruction des deux architectures après correction des règles JNI et des chemins de compilation.
+- `batch1-build-apk.ps1` (PID 20768, démarré à 03 h 58, 3 min). Reconstruction des deux architectures après correction des règles JNI et des chemins de compilation.
 - Première version installée et contrôlée par empreinte. Le tap sur l’icône a provoqué un plantage. R8 a renommé RustWebView. Le nouveau contrôle du paquet défectueux détecte bien trois classes manquantes.
-- La relance et les cinq parcours restent à valider sur la nouvelle version. Aucun APK publié.
+- 11 tests d’empaquetage réussis. La relance et les cinq parcours restent à valider sur la nouvelle version. Aucun APK publié.
 
 ## Accès distant Tailscale PC 32 Go
 
-En attente PC 32 Go / téléphone. Le PC répond. Tailscale absent au dernier relevé, aucun téléphone physique connecté. IP Tailscale indisponible. Scripts et notice déposés, 4 tests Rust et 2 tests Python réussis. Aucune preuve QA-Tailscale-Report.json pour le moment.
+En attente PC 32 Go / téléphone. Tailscale installé, service actif, connexion non établie au dernier contrôle. IP Tailscale indisponible. Scripts et notice déposés, 4 tests Rust et 2 tests Python réussis. Aucune preuve QA-Tailscale-Report.json pour le moment.
 
 ## Décisions ou actions attendues de Samy
 
-- Pour le test distant, installer Tailscale sur le PC 32 Go et le téléphone, connecter les deux appareils au même compte et activer le VPN Android. Aucun secret à transmettre.
+- Pour le test distant, connecter Tailscale sur le PC 32 Go puis activer le VPN sur le téléphone avec le même compte. Aucun secret à transmettre.
 
 ## Backlog post-livraison
 
