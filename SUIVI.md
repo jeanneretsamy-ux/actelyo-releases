@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 04 h 01, heure de Paris.
+Mise à jour le 31 décembre 2026 à 04 h 12, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -16,9 +16,9 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Actions en cours à l’instant T
 
-- `batch1-build-apk.ps1` (PID 20768, démarré à 03 h 58, 3 min). Reconstruction des deux architectures après correction des règles JNI et des chemins de compilation.
-- Première version installée et contrôlée par empreinte. Le tap sur l’icône a provoqué un plantage. R8 a renommé RustWebView. Le nouveau contrôle du paquet défectueux détecte bien trois classes manquantes.
-- 11 tests d’empaquetage réussis. La relance et les cinq parcours restent à valider sur la nouvelle version. Aucun APK publié.
+- `batch1-build-apk.ps1` (PID 20768, 14 min). Whisper terminé pour les deux architectures. Moteur de texte x86_64 terminé, ARM64 en cours. Les trois bibliothèques recompilées ne contiennent plus de chemin de profil Windows.
+- Le premier lancement depuis l’icône a planté. L’optimiseur avait renommé RustWebView. Les nouvelles règles protègent les classes natives. Le contrôle rejette le paquet défectueux et identifie trois classes manquantes.
+- TypeScript et les 11 tests d’empaquetage sont passés. La nouvelle recette exige l’autorisation Android par tap, une actualisation confirmée par le serveur et une vérification du profil après mise à jour. Nouveau lancement encore à vérifier. Aucun APK publié.
 
 ## Accès distant Tailscale PC 32 Go
 
