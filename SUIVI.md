@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 08 h 46, heure de Paris.
+Mise à jour le 31 décembre 2026 à 08 h 59, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -25,8 +25,8 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - Compilation corrigée pour le lecteur PDF et les types de la licence. Les 43 tests techniques passent, ainsi que les deux contrôles TypeScript. Le poste de recette confirme un compte standard. L’isolation et les essais sur l’EXE restent à établir.
 
 - Le paquet initial omettait les dépendances des pilotes de navigation. Après correction, le SDK MCP, Playwright et Puppeteer se chargent depuis le paquet. Le contrôle des 79 fichiers et des 84 dépendances de la passerelle a réussi. Le premier essai interrompu reste exclu des livrables.
-- Reprise ERP terminée pour l’image Windows. Les 14 864 fichiers livrables et la passerelle sont vérifiés après exclusion des fichiers d’essai de Python. L’installateur Inno x64 non signé fait 749 734 088 octets. SHA-256 `3db44262a850d406df71567691d80eaad3e8483e2f7dc7cb2a43cb937daa87e2`.
-- Copie interrompue après 554 696 704 octets. `batch1-erp-conservation304.py` (PID 23600, 30 s, limite 520 s) vérifie une copie d’archive pour libérer de l’espace. L’installation sur le compte dédié reste à tester.
+- Reprise ERP après détection d’un affichage incomplet sur le bon à facturer. Les tableaux du bon et de la facture affichent désormais HT, TVA et TTC dans le code compilé. 28 contrôles de calcul et d’affichage, typage et compilation de l’interface réussis. L’essai Windows reste à faire.
+- `node scripts/package-desktop.mjs` (PID 11524, 1 min 53 s, limite 25 min) prépare le paquet corrigé. Les 688 fichiers de l’interface sont vérifiés. L’ancien transfert incomplet a été retiré. Le poste de recette charge les quatre scripts et le lecteur PDF indépendant.
 
 ## Accès distant Tailscale PC 32 Go
 
