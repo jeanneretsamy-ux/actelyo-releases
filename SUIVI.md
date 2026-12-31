@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 09 h 48, heure de Paris.
+Mise à jour le 31 décembre 2026 à 09 h 57, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -27,8 +27,9 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - Le paquet initial omettait les dépendances des pilotes de navigation. Après correction, le SDK MCP, Playwright et Puppeteer se chargent depuis le paquet. Le contrôle des 79 fichiers et des 84 dépendances de la passerelle a réussi. Le premier essai interrompu reste exclu des livrables.
 - Reprise ERP avec affichage HT, TVA et TTC sur les bons et les factures. Le typage et les 28 tests de montants passent. Après exclusion des fichiers d’essai de Python, les 14 864 fichiers livrables sont vérifiés.
 - Installateur Inno x64 non signé, 749 734 100 octets, SHA-256 `ea526db31e03101a1e08b7df37b5962f20b7d40e5e98a12d4498a8ad05cae958` vérifié sur les deux postes. Le kit du compte standard est en lecture seule.
-- Les contrôles de réparation, de relecture de la facture et de désinstallation sont versionnés. Le test après téléchargement refuse une preuve d’un autre produit ou un fichier modifié. Aucun de ces parcours n’est encore validé sur le bureau Windows.
-- Dernier essai du 32 Go terminé à 9 h 47. Le compte standard existe. Aucun lancement de l’assistant enregistré. La restriction temporaire d’accès aux sources a été retirée et les règles d’accès vérifiées. Aucune commande de recette en cours.
+- Les contrôles de réparation, de relecture de la facture et de désinstallation sont versionnés. Le test prévu après téléchargement rejette le reçu d’un autre produit ou une empreinte de reçu erronée. Aucun de ces parcours n’est encore validé sur le bureau Windows.
+- Le 32 Go a vérifié les dix fichiers du kit. Le contrôle prévu compare la sélection du moteur dans la conversation et les réglages IA, avec un relevé TCP limité à la durée des observations.
+- À 9 h 56, Windows n’avait pas créé le profil du compte de recette. Le lanceur a terminé sans toucher aux permissions. Aucun essai en cours.
 
 ## Accès distant Tailscale PC 32 Go
 
