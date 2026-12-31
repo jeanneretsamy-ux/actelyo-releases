@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 01 h 36, heure de Paris.
+Mise à jour le 31 décembre 2026 à 01 h 49, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -16,10 +16,10 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Actions en cours à l’instant T
 
-- `batch1-build-mobile.ps1` (PID 21248, 17 min 30 s). Whisper compilé sur les deux architectures. Compilation de llama.cpp x86_64 en cours. Modèle vocal et ressources OCR contrôlés.
-- Émulateur neuf Android 35 x86_64 démarré en 143,4 s, puis éteint pour libérer la mémoire.
-- `python -m legal_link.ingress` (PID de lancement 23112, 13 min). Le relais local accepte le certificat d’essai et refuse l’accès sans certificat.
-- Services isolés de recette démarrés en 132,2 s puis refermés. HTTPS vérifié pour le SSO et le relais. Aucun essai de connexion depuis le téléphone à ce stade.
+- `batch1-build-mobile.ps1` (PID 21248, 30 min 36 s). Whisper compilé pour les deux architectures. llama.cpp compilé pour x86_64, étape 49/77 pour ARM64.
+- `emulator.exe -avd ActelyoQA35` (PID 9916, 4 min). Redémarrage en 98,1 s. Client VPN installé dans l’émulateur. Configuration par l’interface en cours.
+- `python -m legal_link.ingress` (PID de lancement 23112, 26 min). Le relais local accepte le certificat d’essai et refuse l’accès sans certificat. Connexion du téléphone au serveur à tester.
+- Démarrage isolé du SSO et du relais vérifié. Chargement du modèle local de recette en 62 s lors d’un essai séparé.
 - 35 contrôles de publication réussis sur 35. Téléchargement anonyme du tableau vérifié par SHA-256. Aucun APK publié.
 
 ## Décisions ou actions attendues de Samy
