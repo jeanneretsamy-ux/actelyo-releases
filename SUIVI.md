@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 02 h 40, heure de Paris.
+Mise à jour le 31 décembre 2026 à 02 h 50, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -16,10 +16,10 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Actions en cours à l’instant T
 
-- `batch1-build-apk.ps1` (PID 4884, 43 min). Interface générée et 132 tests préalables réussis après correction de la configuration CSS.
-- `cargo build --target x86_64-linux-android --release` (PID 24408, 41 min). Le journal mentionne 269 paquets sur 284. ARM64 puis assemblage à suivre.
-- Whisper et llama.cpp compilés pour les deux architectures. Pilote de recette versionné. Essai préalable sur Android 35 réussi pour la connexion WireGuard privée et la capture vidéo. La recette de l’application reste à faire.
-- 35 contrôles de publication réussis sur 35. Téléchargement anonyme du tableau vérifié par SHA-256. Aucun APK publié.
+- `batch1-build-apk.ps1` (PID 4884, 53 min). Bibliothèque x86_64 compilée en 47 min 15 s. Après refus du lien symbolique Windows, la vérification de l’interface et la copie de la bibliothèque ont réussi.
+- `cargo build --target aarch64-linux-android --release` (PID 27520, 2 min 32 s). Le journal ARM64 mentionne 31 paquets sur 284. Les dépendances communes déjà compilées peuvent être réutilisées.
+- Menu Dossiers de préversion versionné et vérifié par TypeScript et Vite. Réassemblage à faire pour les deux architectures avant les essais par gestes Android.
+- Tunnel WireGuard de test établi lors du contrôle préalable. 132 tests préalables de l’application et 35 contrôles de publication réussis. Aucun APK publié.
 
 ## Accès distant Tailscale PC 32 Go
 
