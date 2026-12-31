@@ -4,7 +4,7 @@
 
 | Produit | Dernière préversion disponible |
 | --- | --- |
-| Legal Link · Actelyo Mobile | En préparation |
+| Legal Link · Actelyo Mobile | [0.2.10-rc1 et preuves](https://github.com/jeanneretsamy-ux/actelyo-releases/releases/tag/legallink-v0.2.10-rc1) · [Télécharger l’APK](https://github.com/jeanneretsamy-ux/actelyo-releases/releases/download/legallink-v0.2.10-rc1/Legal-Link-Actelyo-Mobile-0.2.10-rc1-android.apk) |
 | Actelyo ERP | En attente |
 | Actelyo Law Harness | En attente |
 | Actelyo LLM Studio | En attente |
