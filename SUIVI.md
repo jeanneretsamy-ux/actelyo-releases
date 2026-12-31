@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 03 h 00, heure de Paris.
+Mise à jour le 31 décembre 2026 à 03 h 11, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -16,8 +16,8 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Actions en cours à l’instant T
 
-- `batch1-build-apk.ps1` (PID 4884, 1 h 03). Bibliothèque x86_64 compilée en 47 min 15 s. Après refus du lien symbolique Windows, la vérification de l’interface et la copie de la bibliothèque ont réussi.
-- `cargo build --target aarch64-linux-android --release` (PID 27520, 12 min 27 s). Le journal ARM64 mentionne 143 paquets de la liste de 284. Ce nombre ne mesure pas le temps restant.
+- `batch1-build-apk.ps1` (PID 4884, 1 h 14). Bibliothèque x86_64 compilée en 47 min 15 s. Refus du lien symbolique Windows géré par vérification de l’interface et copie du fichier.
+- `cargo build --target aarch64-linux-android --release` (PID 27520, 23 min). Compilation du client Legal Link ARM64 en cours. Les dépendances communes déjà compilées ont été réutilisées.
 - Menu Dossiers de préversion versionné et vérifié par TypeScript et Vite. Prochaine vérification sur les deux architectures après réassemblage, puis essais par gestes Android.
 - Tunnel WireGuard de test établi lors du contrôle préalable. 132 tests préalables de l’application et 35 contrôles de publication réussis. Aucun APK publié.
 
