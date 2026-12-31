@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 00 h 47, heure de Paris.
+Mise à jour le 31 décembre 2026 à 01 h 01, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -16,9 +16,10 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Actions en cours à l’instant T
 
-- 17,15 Go libres sur 25 Go requis, contre 3,85 Go au départ. Inventaire des anciens bancs par `python -I -B -X utf8 -c` (PID 5444, 25 min et PID 17736, 3 min), contrôle des dépendances par `python batch1-check-node.py` (PID 6364, 37 s).
-- Automatisation distante en pause. Sept verrous orphelins retirés.
-- Politique de préversion poussée pour revue. 35 tests sur 35 réussis. Téléchargement anonyme du tableau vérifié par SHA-256. Les installateurs restent à tester.
+- Espace libre mesuré à 23,76 Go, contre 3,85 Go au départ. Le seuil de 25 Go a été franchi puis l’espace disponible a diminué. Récupération d’une marge avant compilation.
+- `python batch1-clean-partial.py` (PID 13676, 3 min 35 s) et `python batch1-clean-libonly.py` (PID 25848, 12 s) retirent les anciens fichiers de fabrication vérifiés. `python batch1-check-libimage.py` (PID 16968, 49 s) vérifie les bibliothèques de banc.
+- Arbre de livraison mobile contrôlé, accélération matérielle WHPX disponible. Aucun essai Android qualifié à cette heure.
+- Politique de préversion poussée pour revue. 35 tests sur 35 réussis. Téléchargement anonyme du tableau vérifié par SHA-256.
 
 ## Décisions ou actions attendues de Samy
 
