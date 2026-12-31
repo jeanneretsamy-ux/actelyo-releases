@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 03 h 27, heure de Paris.
+Mise à jour le 31 décembre 2026 à 03 h 38, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -16,10 +16,10 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Actions en cours à l’instant T
 
-- `batch1-build-apk.ps1` (PID 20612, 27 s). Reprise avec le menu Dossiers et 768 Mio de mémoire de classes Java. Contrôle lintVital maintenu.
-- Premier passage terminé pour les deux bibliothèques Android. x86_64 en 47 min 15 s, ARM64 en 27 min 15 s. Leurs empreintes d’interface correspondent.
+- `batch1-build-apk.ps1` (PID 20612, 12 min). Reprise avec le menu Dossiers et 768 Mio de mémoire de classes Java. Contrôle lintVital maintenu.
+- Nouvelle bibliothèque x86_64 compilée en 8 min 38 s, interface vérifiée. `rustc` ARM64 (PID 28076, 15 s) en cours sur le client. Les 132 tests préalables ont de nouveau réussi.
 - Premier assemblage interrompu pendant `lintVitalAnalyzeRelease` par `OutOfMemoryError: Metaspace` à 384 Mio. Journal conservé. Aucun APK publié.
-- Tunnel WireGuard de test établi lors du contrôle préalable. 132 tests préalables de l’application et 35 contrôles de publication réussis au premier passage.
+- Tunnel WireGuard de test établi lors du contrôle préalable. 35 contrôles de publication réussis.
 
 ## Accès distant Tailscale PC 32 Go
 
