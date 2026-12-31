@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 04 h 12, heure de Paris.
+Mise à jour le 31 décembre 2026 à 04 h 24, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -16,9 +16,9 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Actions en cours à l’instant T
 
-- `batch1-build-apk.ps1` (PID 20768, 14 min). Whisper terminé pour les deux architectures. Moteur de texte x86_64 terminé, ARM64 en cours. Les trois bibliothèques recompilées ne contiennent plus de chemin de profil Windows.
-- Le premier lancement depuis l’icône a planté. L’optimiseur avait renommé RustWebView. Les nouvelles règles protègent les classes natives. Le contrôle rejette le paquet défectueux et identifie trois classes manquantes.
-- TypeScript et les 11 tests d’empaquetage sont passés. La nouvelle recette exige l’autorisation Android par tap, une actualisation confirmée par le serveur et une vérification du profil après mise à jour. Nouveau lancement encore à vérifier. Aucun APK publié.
+- `batch1-build-apk.ps1` (PID 20768, 26 min). Les quatre bibliothèques de voix et de texte ont été recompilées pour x86_64 et ARM64. Contrôle effectué sur les quatre fichiers, aucun chemin de profil Windows. La compilation Rust x86_64 a commencé avec le remappage des chemins.
+- Le premier lancement depuis l’icône a planté. L’optimiseur avait renommé RustWebView. Les nouvelles règles protègent les classes natives. Le contrôle rejette bien le premier APK et repère trois classes manquantes.
+- TypeScript et les onze tests d’empaquetage sont passés. La nouvelle recette exige l’autorisation Android par tap, une actualisation confirmée par le serveur et une vérification du profil après mise à jour. Nouveau lancement encore à vérifier. Aucun APK publié.
 
 ## Accès distant Tailscale PC 32 Go
 
