@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 15 h 15, heure de Paris.
+Mise à jour le 31 décembre 2026 à 15 h 34, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -22,11 +22,11 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - Après téléchargement, 24 étapes de réinstallation et 26 étapes de création, import et recherche hors connexion ont réussi sur l’APK public.
 - ERP 1.8.6-rc1, contrôles du paquet et des montants terminés. Les 14 864 fichiers de l’image corrigée sont vérifiés. L’installateur Inno x64 non signé de 749 734 100 octets a le même SHA-256 sur les deux postes, `ea526db31e03101a1e08b7df37b5962f20b7d40e5e98a12d4498a8ad05cae958`.
 - À 14 h 02, le profil du compte de recette n’avait pas encore été ouvert. Essais sur le bureau Windows reportés au retour de l’utilisateur. Le kit de vérification est prêt.
-- Law Harness 223, branche privée contrôlée. Les quatre démarrages de Python 3.14.10 avec import de la gestion des dossiers et des mandats ont réussi hors installation, dans deux emplacements différents. Six contrôles techniques du lanceur sont réussis. L’installation, la réparation et la visibilité du mandat entre demandeur et réviseur restent à tester.
-- Law, compilation de l’interface et contrôle des types réussis (17 748 modules). Les 2 247 fichiers du pilote sont vérifiés. Assemblage Windows en cours (assembler223.cjs, PID 25860, 17 min). L’audit complémentaire de l’ancienne base a atteint sa limite après 50 000 vérifications sans anomalie. Le paquet final sera vérifié séparément.
-- La reconstitution de l’ancienne archive de secours reste indépendante de la compilation actuelle (batch1-law-resources.py, PID 28844, 59 min).
+- Law Harness 223, branche privée contrôlée. Les quatre démarrages de Python 3.14.10 avec import de la gestion des dossiers et des mandats ont réussi hors installation, dans deux emplacements différents. Six contrôles techniques du lanceur sont réussis. L’installation et la réparation restent à tester.
+- Law, compilation des 17 748 modules et assemblage Windows réussis. Les 2 247 fichiers du pilote sont vérifiés. L’essai technique du PDF a distingué deux loyers et refusé l’accès après révocation. Contrôles techniques en cours (batch1-law-image.py validate, PID 19916, 7 min). L’audit complémentaire de l’ancienne base a atteint sa limite après 50 000 vérifications sans anomalie.
+- La revue de mandat entre deux comptes Windows est bloquée dans la version actuelle. Le réviseur ne reçoit aucune demande du collaborateur. Retirer un avis avant ouverture ne retire pas le droit de lecture après ouverture.
 - Studio 3.0.44-rc1, 144 fichiers sources vérifiés, moteur CPU b12202 et 358 tests techniques réussis. L’installateur x64 non signé est construit, 208 002 297 octets, SHA-256 `4d28dd9bac7f7829e49b520f002a67de1d85e29cd75fd07fd48c3733a0aef1b7`. Les 20 alertes sur le contenu correspondent à des fichiers d’origine vérifiés.
-- RAG, recherche d’extraits par espace et références avec tirets intégrées à la branche privée. 47 tests ciblés réussis. Les 23 683 empreintes des bibliothèques QuShu correspondent. Le téléchargement direct avec Yarn a expiré. Les 731 archives attendues sont récupérées et vérifiées. Préparation hors ligne en cours (Yarn, PID 22024, 13 min). L’indexation E5, la suppression d’une pièce et la recherche hors ligne restent à vérifier.
+- RAG, recherche d’extraits par espace et références avec tirets intégrées à la branche privée. 47 tests ciblés réussis. Les 23 683 empreintes des bibliothèques QuShu correspondent. Après une interruption, la préparation hors ligne de l’interface a réussi. Les 731 archives d’interface, 1 043 archives serveur et 593 dépendances du collecteur sont vérifiées. Compilation en cours (Vite, lanceur PID 12332, 1 min). Les composants natifs, l’indexation E5 et la recherche après redémarrage restent à vérifier.
 - Espace prévu pour les essais successifs, marge comprise, environ 3 Gio pour l’ERP déjà déposé et 3,2 Gio pour Studio avec le GGUF de 491 Mo vérifié. Prévoir davantage pour Law, environ 8,4 Gio hors fichiers d’installation selon l’inventaire provisoire.
 - ¹ Le tag prévu par le plan est antérieur à la version des sources RAG retenues. Le numéro du logiciel installé sera conservé. Aucune version Windows publiée.
 
