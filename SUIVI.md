@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 04 h 38, heure de Paris.
+Mise à jour le 31 décembre 2026 à 04 h 45, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -16,9 +16,9 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Actions en cours à l’instant T
 
-- `batch1-build-apk.ps1` (PID 20768, 40 min). Les quatre bibliothèques de voix et de texte ont été recompilées. Aucun chemin de profil Windows trouvé dans ces quatre fichiers. Rust a lancé 243 des 284 compilations observées lors du premier passage x86_64. ARM64 et assemblage final à suivre.
-- Le premier lancement depuis l’icône a planté. L’optimiseur avait renommé RustWebView. Les nouvelles règles protègent les classes natives. Le contrôle rejette le premier APK et repère trois classes manquantes.
-- La vérification d’identité a refusé le premier APK comme mise à jour RC2. La recette vérifie aussi l’empreinte du paquet installé avant la mise à jour et la réinstallation. Il reste à exécuter ces parcours sur le nouvel APK. Aucun APK publié.
+- `batch1-build-apk.ps1` (PID 20768, 46 min). Module x86_64 compilé. Windows a refusé la création du lien symbolique. Le script a copié la bibliothèque, puis la comparaison SHA-256 a confirmé son identité. Les trois bibliothèques x86_64 passent le contrôle des données privées. La compilation Rust ARM64 a commencé.
+- Le premier lancement depuis l’icône a planté. L’optimiseur avait renommé RustWebView. Les nouvelles règles protègent les classes natives. Le contrôle rejette bien le premier APK et repère trois classes manquantes.
+- La première version a été refusée comme mise à jour RC2 par le contrôle d’identité. Le scénario vérifie aussi l’empreinte sur Android avant chaque changement de version. Les essais du nouvel APK restent à faire. Aucun APK publié.
 
 ## Accès distant Tailscale PC 32 Go
 
