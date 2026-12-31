@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 06 h 49, heure de Paris.
+Mise à jour le 31 décembre 2026 à 07 h 01, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -22,7 +22,8 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - Après téléchargement, 24 étapes de réinstallation et 26 étapes de création, import et recherche hors connexion ont réussi sur l’APK public.
 - ERP, préparation de la version 1.8.6-rc1. La branche privée est synchronisée. Les 2 247 empreintes du pilote, le graphe contractuel, les fichiers de reconnaissance vocale et les huit scripts de la passerelle sont vérifiés.
 - Premier arrêt de sécurité avant l’assemblage. Les 54 références de travail privées sont exclues de la copie de fabrication. Les originaux restent conservés dans le dépôt privé.
-- `npm run desktop:build` (hôte PID 20988, 42 s) sur le poste de fabrication. Le poste de recette Windows a répondu. L’espace libre et la session dédiée restent à préparer.
+- Compilation corrigée pour le lecteur PDF et les types de la licence. Les 43 tests techniques passent, ainsi que les deux contrôles TypeScript. Le poste de recette confirme un compte standard. L’isolation et les essais sur l’EXE restent à établir.
+- `npm run desktop:build` (hôte PID 28824, 5 min 48 s). Interface produite, assemblage du processus principal en cours.
 
 ## Accès distant Tailscale PC 32 Go
 
