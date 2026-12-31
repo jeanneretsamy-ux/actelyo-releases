@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 08 h 59, heure de Paris.
+Mise à jour le 31 décembre 2026 à 09 h 06, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -25,8 +25,8 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - Compilation corrigée pour le lecteur PDF et les types de la licence. Les 43 tests techniques passent, ainsi que les deux contrôles TypeScript. Le poste de recette confirme un compte standard. L’isolation et les essais sur l’EXE restent à établir.
 
 - Le paquet initial omettait les dépendances des pilotes de navigation. Après correction, le SDK MCP, Playwright et Puppeteer se chargent depuis le paquet. Le contrôle des 79 fichiers et des 84 dépendances de la passerelle a réussi. Le premier essai interrompu reste exclu des livrables.
-- Reprise ERP après détection d’un affichage incomplet sur le bon à facturer. Les tableaux du bon et de la facture affichent désormais HT, TVA et TTC dans le code compilé. 28 contrôles de calcul et d’affichage, typage et compilation de l’interface réussis. L’essai Windows reste à faire.
-- `node scripts/package-desktop.mjs` (PID 11524, 1 min 53 s, limite 25 min) prépare le paquet corrigé. Les 688 fichiers de l’interface sont vérifiés. L’ancien transfert incomplet a été retiré. Le poste de recette charge les quatre scripts et le lecteur PDF indépendant.
+- Reprise ERP pour corriger l’affichage du bon et de la facture. Les 28 contrôles de calcul et d’affichage, le typage et la compilation de l’interface ont réussi. L’archive de l’application contient 714 fichiers et le contrôle de confidentialité n’y détecte aucune clé ni poids privé.
+- `batch1-erp-inventory.py` (PID 27248, 4 min 10 s) vérifie les empreintes des fichiers Windows. Le 32 Go a chargé les contrôles du client, de la relance, de l’export PDF et des connexions TCP. Leur exécution à l’écran reste à faire.
 
 ## Accès distant Tailscale PC 32 Go
 
