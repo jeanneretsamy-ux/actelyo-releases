@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 07 h 01, heure de Paris.
+Mise à jour le 31 décembre 2026 à 07 h 16, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -23,7 +23,9 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - ERP, préparation de la version 1.8.6-rc1. La branche privée est synchronisée. Les 2 247 empreintes du pilote, le graphe contractuel, les fichiers de reconnaissance vocale et les huit scripts de la passerelle sont vérifiés.
 - Premier arrêt de sécurité avant l’assemblage. Les 54 références de travail privées sont exclues de la copie de fabrication. Les originaux restent conservés dans le dépôt privé.
 - Compilation corrigée pour le lecteur PDF et les types de la licence. Les 43 tests techniques passent, ainsi que les deux contrôles TypeScript. Le poste de recette confirme un compte standard. L’isolation et les essais sur l’EXE restent à établir.
-- `npm run desktop:build` (hôte PID 28824, 5 min 48 s). Interface produite, assemblage du processus principal en cours.
+
+- Le paquet initial omettait les dépendances des pilotes de navigation. Après correction, le SDK MCP, Playwright et Puppeteer se chargent depuis le paquet. Le contrôle des 79 fichiers et des 84 dépendances de la passerelle a réussi. Le premier essai interrompu reste exclu des livrables.
+- Préparation d’un nouvel assemblage sur la branche synchronisée. Aucun installateur en cours de diffusion.
 
 ## Accès distant Tailscale PC 32 Go
 
