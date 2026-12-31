@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 08 h 27, heure de Paris.
+Mise à jour le 31 décembre 2026 à 08 h 34, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -25,7 +25,8 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - Compilation corrigée pour le lecteur PDF et les types de la licence. Les 43 tests techniques passent, ainsi que les deux contrôles TypeScript. Le poste de recette confirme un compte standard. L’isolation et les essais sur l’EXE restent à établir.
 
 - Le paquet initial omettait les dépendances des pilotes de navigation. Après correction, le SDK MCP, Playwright et Puppeteer se chargent depuis le paquet. Le contrôle des 79 fichiers et des 84 dépendances de la passerelle a réussi. Le premier essai interrompu reste exclu des livrables.
-- Reprise ERP terminée pour l’image Windows 1.8.6-rc1. Archive de l’interface vérifiée, 714 fichiers. Inventaire de l’ensemble des fichiers et contrôle de confidentialité en cours, PID 27284, `batch1-erp-inventory.py` depuis 2 min. Le pilote de recette refuse le compte habituel comme prévu. Aucun essai de l’installateur validé.
+- Reprise ERP terminée pour l’image Windows 1.8.6-rc1. Après retrait des 1 578 fichiers d’essai de Python, les 14 864 fichiers livrables et la passerelle sont vérifiés. Les deux marqueurs de format de clé ont été identifiés comme du texte de programme. Aucun secret détecté par le contrôle.
+- `ISCC.exe` (PID 17536, 15 s) assemble le paquet x64 en un seul fichier. Sur le PC de recette, les trois outils de test et les 32 fichiers de leur interpréteur sont contrôlés. Lancement refusé dans le compte habituel comme prévu. Aucun essai d’installation validé.
 
 ## Accès distant Tailscale PC 32 Go
 
