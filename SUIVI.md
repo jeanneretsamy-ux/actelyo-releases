@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 20 h 10, heure de Paris.
+Mise à jour le 31 décembre 2026 à 21 h 27, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -23,8 +23,8 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - **ERP 1.8.6-rc1**. Installateur non signé de 749 734 100 octets, SHA-256 `ea526db31e03101a1e08b7df37b5962f20b7d40e5e98a12d4498a8ad05cae958` identique sur les deux postes. Installation isolée, menu Démarrer et mode local validés.
 - Une fiche client, deux dossiers. Le compteur est passé de 0 à 1 puis 2. Après fermeture par la croix, aucun processus après 15 s. Les deux références sont toujours liées au même client à la relance. Les droits du compte de recette ont été rétablis à l’identique. Relecture croisée de quatre archives réussie, 92 fichiers dont 47 captures et 34 journaux.
 - Le test de facturation a échoué en lisant la liste « Dossier financier », avant toute saisie de montant. Le pilote attend désormais deux lectures stables. Sur le poste local, la création passe par un bon à facturer. Ce chemin diffère de « Nouvelle facture » sur le Web. Les réglages IA, le PDF, le paiement et la réparation restent à contrôler. Aucune activation demandée à ce stade.
-- Le premier délai de reprise a expiré sans écriture. À 19 h 49 Windows indiquait que le profil de recette n’était plus chargé. Le signal du lanceur reste figé à 19 h 50 min 31 depuis le changement de session. Le contrôle révisé exige une nouvelle demande et vérifie le profil avant toute modification des droits.
-- **Law Harness 223**. Python embarqué a réussi quatre démarrages à deux emplacements. Le contrôle PDF distingue les loyers et rejette un accès révoqué. Les 127 259 fichiers de l’image sont vérifiés. Les deux premiers assemblages se sont arrêtés sur la limite de durée puis sur l’espace disque. Assemblage repris seul (batch1-law-build-local.py --retry-space, PID 15004 depuis 103 min). ISCC, PID 33188 depuis 79 min, est au deuxième volume. Le 31 décembre à 20 h 09, les fichiers totalisaient 2 118 685 828 octets. Vérification finale en attente.
+- Les deux contrôles FINANCES se sont terminés sans modifier les droits. Le premier a expiré sans demande unique. Le second a trouvé le profil de recette déchargé. Dernier signal du lanceur à 19 h 50 min 31. Le poste de recette est injoignable après le redémarrage du poste principal. Deux signaux récents du même processus et une demande unique sont nécessaires pour reprendre.
+- **Law Harness 223**. Python embarqué a réussi quatre démarrages à deux emplacements. Le contrôle PDF distingue les loyers et rejette un accès révoqué. Les 127 259 fichiers de l’image sont vérifiés. Les deux premiers assemblages se sont arrêtés sur la limite de durée puis sur l’espace disque. Windows s’est arrêté pendant la troisième tentative. Les volumes interrompus sont conservés à part. Reprise locale à 21 h 25 min 46 (batch1-law-build-local.py --retry-reboot, PID 5308 depuis 1 min), avec vérification du même inventaire avant compilation. Aucun essai Windows de Law validé.
 - La revue des mandats reste bloquée entre deux comptes Windows. Les demandes sont stockées par profil. Le réviseur ne reçoit rien et la révocation de l’avis ne retire pas l’accès au dossier. Les cinq pilotes restent à exécuter sur l’application installée.
 - **Studio 3.0.44-rc1**. 358 tests techniques réussis. L’installateur non signé de 208 002 297 octets est disponible sur le 32 Go. SHA-256 `4d28dd9bac7f7829e49b520f002a67de1d85e29cd75fd07fd48c3733a0aef1b7`. Huit fichiers de test corrigés et vérifiés sur la branche privée. Le contrôle des processus est limité à la session de recette. Kit vérifié localement avec le GGUF de 491 Mo. Installation, réponse IA et migration depuis la 3.0.39 restent à tester.
 - **RAG**. 47 tests ciblés réussis. Interface, services, 64 fichiers natifs et client Prisma préparés. Le moteur Python autonome a passé la relecture des 23 716 fichiers. L’assemblage s’est arrêté à 808 s pour protéger le disque. Les fichiers temporaires incomplets ont été retirés. Nouvelle fabrication prévue après Law. Les deux pilotes et cinq pièces de recette ont passé les contrôles statiques. L’indexation E5 et la recherche après relance restent à tester.
@@ -32,7 +32,7 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 
 ## Accès distant Tailscale PC 32 Go
 
-En attente PC 32 Go / téléphone. IP Tailscale du PC vérifiée `100.91.34.62`. Dernière connexion constatée sur le 32 Go. La nouvelle vérification réseau ne permet pas de confirmer sa disponibilité. Aucun Android du même compte signalé en ligne. Le pont interne sur le port 8445 ne répond pas encore. Scripts et notice déposés, 4 tests Rust et 2 tests Python réussis. Aucune preuve QA-Tailscale-Report.json pour le moment.
+En attente PC 32 Go / téléphone. IP Tailscale du PC vérifiée `100.91.34.62`. Dernière connexion constatée sur le 32 Go. La vérification réseau ne confirme plus sa disponibilité. Ce poste ne détecte aucun téléphone Android via USB. Aucun Android du même compte signalé en ligne. Le pont interne sur le port 8445 ne répond pas encore. Scripts et notice déposés, 4 tests Rust et 2 tests Python réussis. Aucune preuve QA-Tailscale-Report.json pour le moment.
 
 ## Décisions ou actions attendues de Samy
 
