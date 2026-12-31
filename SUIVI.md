@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 15 h 34, heure de Paris.
+Mise à jour le 31 décembre 2026 à 15 h 50, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -21,12 +21,12 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - La relecture du message depuis le serveur est validée. La synthèse a ajouté une information absente du texte. La transcription et le RAG étaient indisponibles. Le téléphone physique reste à tester.
 - Après téléchargement, 24 étapes de réinstallation et 26 étapes de création, import et recherche hors connexion ont réussi sur l’APK public.
 - ERP 1.8.6-rc1, contrôles du paquet et des montants terminés. Les 14 864 fichiers de l’image corrigée sont vérifiés. L’installateur Inno x64 non signé de 749 734 100 octets a le même SHA-256 sur les deux postes, `ea526db31e03101a1e08b7df37b5962f20b7d40e5e98a12d4498a8ad05cae958`.
-- À 14 h 02, le profil du compte de recette n’avait pas encore été ouvert. Essais sur le bureau Windows reportés au retour de l’utilisateur. Le kit de vérification est prêt.
+- L’utilisateur a ouvert la session de recette. Le partage Windows ne répond plus au contrôle depuis le poste de pilotage. Le test d’installation ERP attend le contrôle de l’isolation.
 - Law Harness 223, branche privée contrôlée. Les quatre démarrages de Python 3.14.10 avec import de la gestion des dossiers et des mandats ont réussi hors installation, dans deux emplacements différents. Six contrôles techniques du lanceur sont réussis. L’installation et la réparation restent à tester.
-- Law, compilation des 17 748 modules et assemblage Windows réussis. Les 2 247 fichiers du pilote sont vérifiés. L’essai technique du PDF a distingué deux loyers et refusé l’accès après révocation. Contrôles techniques en cours (batch1-law-image.py validate, PID 19916, 7 min). L’audit complémentaire de l’ancienne base a atteint sa limite après 50 000 vérifications sans anomalie.
+- Law, compilation des 17 748 modules et validation technique de l’image réussies. Les 2 247 fichiers du pilote sont vérifiés. Le contrôle PDF a distingué deux loyers et refusé l’accès après révocation. Assemblage de l’installateur en cours (batch1-law-build-local.py --package, PID 14260, 14 min).
 - La revue de mandat entre deux comptes Windows est bloquée dans la version actuelle. Le réviseur ne reçoit aucune demande du collaborateur. Retirer un avis avant ouverture ne retire pas le droit de lecture après ouverture.
 - Studio 3.0.44-rc1, 144 fichiers sources vérifiés, moteur CPU b12202 et 358 tests techniques réussis. L’installateur x64 non signé est construit, 208 002 297 octets, SHA-256 `4d28dd9bac7f7829e49b520f002a67de1d85e29cd75fd07fd48c3733a0aef1b7`. Les 20 alertes sur le contenu correspondent à des fichiers d’origine vérifiés.
-- RAG, recherche d’extraits par espace et références avec tirets intégrées à la branche privée. 47 tests ciblés réussis. Les 23 683 empreintes des bibliothèques QuShu correspondent. Après une interruption, la préparation hors ligne de l’interface a réussi. Les 731 archives d’interface, 1 043 archives serveur et 593 dépendances du collecteur sont vérifiées. Compilation en cours (Vite, lanceur PID 12332, 1 min). Les composants natifs, l’indexation E5 et la recherche après redémarrage restent à vérifier.
+- RAG, recherche d’extraits par espace et références avec tirets intégrées à la branche privée. 47 tests ciblés réussis. Les 23 683 empreintes des bibliothèques QuShu correspondent. Après une interruption, la préparation hors ligne de l’interface a réussi. Les 731 archives d’interface, 1 043 archives serveur et 593 dépendances du collecteur sont vérifiées. La compilation de l’interface a produit 255 fichiers. Préparation hors ligne du collecteur (batch1-rag-service-prod.py collector, PID 17052, 12 min). Les archives Windows ont été récupérées. Vérification du fonctionnement des composants natifs, de l’indexation E5 et de la recherche après redémarrage à venir.
 - Espace prévu pour les essais successifs, marge comprise, environ 3 Gio pour l’ERP déjà déposé et 3,2 Gio pour Studio avec le GGUF de 491 Mo vérifié. Prévoir davantage pour Law, environ 8,4 Gio hors fichiers d’installation selon l’inventaire provisoire.
 - ¹ Le tag prévu par le plan est antérieur à la version des sources RAG retenues. Le numéro du logiciel installé sera conservé. Aucune version Windows publiée.
 
@@ -36,7 +36,7 @@ En attente PC 32 Go / téléphone. Tailscale installé, service actif, connexion
 
 ## Décisions ou actions attendues de Samy
 
-- Au retour devant le 32 Go, ouvrir la session de recette en conservant la session habituelle ouverte. Signaler quand le bureau est visible avant de relancer le contrôle.
+- Conserver les deux sessions ouvertes sur le PC de recette. Attendre la confirmation de l’isolation avant de démarrer le test.
 - Pour le test distant, connecter Tailscale sur le PC 32 Go puis activer le VPN sur le téléphone avec le même compte. Aucun secret à transmettre.
 
 ## Backlog post-livraison
