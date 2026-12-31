@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 31 décembre 2026 à 14 h 42, heure de Paris.
+Mise à jour le 31 décembre 2026 à 14 h 59, heure de Paris.
 
 **Canal public de préversion temporaire — signature optionnelle.** La vente passera par le portail client Actelyo, avec compte, licence Ed25519 et téléchargement temporaire depuis un stockage privé. Ce dépôt sera retiré lors de la mise en vente.
 
@@ -23,9 +23,11 @@ Chaque fraction compte les parcours validés sur le logiciel installé. Les essa
 - ERP 1.8.6-rc1, contrôles du paquet et des montants terminés. Les 14 864 fichiers de l’image corrigée sont vérifiés. L’installateur Inno x64 non signé de 749 734 100 octets a le même SHA-256 sur les deux postes, `ea526db31e03101a1e08b7df37b5962f20b7d40e5e98a12d4498a8ad05cae958`.
 - À 14 h 02, le profil du compte de recette n’avait pas encore été ouvert. Essais sur le bureau Windows reportés au retour de l’utilisateur. Le kit de vérification est prêt.
 - Law Harness 223, branche privée contrôlée. Les quatre démarrages de Python 3.14.10 avec import de la gestion des dossiers et des mandats ont réussi hors installation, dans deux emplacements différents. Six contrôles techniques du lanceur sont réussis. L’installation et la réparation restent à tester.
-- Law, 1 450 dépendances installées. Compilation et vérification des types depuis 14 h 38 (compiler223.mjs, PID 21136, environ 4 min). Contrôle complémentaire des sources (PID 28108, 27 min, limite 35 min), reconstruction de l’archive de secours (PID 28844, 26 min).
+- Law, compilation de l’interface et contrôle des types réussis (17 748 modules). Les 2 247 fichiers du pilote sont vérifiés. Assemblage Windows en cours (assembler223.cjs, PID 25860, 1 min). L’audit complémentaire de l’ancienne base a atteint sa limite après 50 000 vérifications sans anomalie. Le paquet final sera vérifié séparément.
+- La reconstitution de l’ancienne archive de secours reste indépendante de la compilation actuelle (batch1-law-resources.py, PID 28844, 43 min).
 - Studio 3.0.44-rc1, 144 fichiers sources vérifiés, moteur CPU b12202 et 358 tests techniques réussis. L’installateur x64 non signé est construit, 208 002 297 octets, SHA-256 `4d28dd9bac7f7829e49b520f002a67de1d85e29cd75fd07fd48c3733a0aef1b7`. Les 20 alertes sur le contenu correspondent à des fichiers d’origine vérifiés.
-- RAG, correction du choix du modèle sur profil neuf synchronisée sur la branche privée. 46 tests techniques réussis. Le fichier du modèle public est accessible. Vérification des 23 683 fichiers des bibliothèques en cours depuis 14 h 41, limite de 10 min. La qualité de recherche et le fonctionnement hors ligne restent à mesurer.
+- RAG, recherche d’extraits par espace et références avec tirets intégrées à la branche privée. 47 tests ciblés réussis. Les 23 683 empreintes des bibliothèques QuShu correspondent. Préparation de l’interface en cours (Yarn, PID 29500, 5 min, reprises réseau). L’indexation E5, la suppression d’une pièce et la recherche hors ligne restent à vérifier.
+- Espace prévu pour les essais successifs, marge comprise, environ 3 Gio pour l’ERP déjà déposé et 3,2 Gio pour Studio avec le GGUF de 491 Mo vérifié. Prévoir davantage pour Law, environ 8,4 Gio hors fichiers d’installation selon l’inventaire provisoire.
 - ¹ Le tag prévu par le plan est antérieur à la version des sources RAG retenues. Le numéro du logiciel installé sera conservé. Aucune version Windows publiée.
 
 ## Accès distant Tailscale PC 32 Go
