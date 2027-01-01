@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 1er janvier 2027 à 17 h 42, heure de Paris.
+Mise à jour le 1er janvier 2027 à 21 h 42, heure de Paris.
 
 **Canal public de préversion temporaire. Signature optionnelle.** La vente passera par le portail client Actelyo avec licence et téléchargement privé.
 
@@ -16,7 +16,8 @@ Seule l’application Android est disponible en préversion publique. Les compte
 
 ## Résultats
 
-- **Legal Link** a réussi les cinq parcours sur émulateur Android. Le [rapport de recette](https://github.com/jeanneretsamy-ux/actelyo-releases/releases/download/legallink-v0.2.10-rc1/QA-Report.json) accompagne la préversion. Le test distant depuis un téléphone reste à faire.
+- **Legal Link** a réussi les cinq parcours sur émulateur Android. Le téléchargement anonyme des cinq fichiers a de nouveau réussi. Les 135 captures et 30 vidéos référencées dans le [rapport de recette](https://github.com/jeanneretsamy-ux/actelyo-releases/releases/download/legallink-v0.2.10-rc1/QA-Report.json) sont présentes dans l’archive. Les empreintes des captures concordent.
+- Les empreintes **Windows** des quatre installateurs, des deux volumes et du lanceur de Law Harness concordent avec les fichiers de fabrication. Les rapports et les archives de preuves sur les versions candidates manquent encore. Les sommes de contrôle définitives seront établies après ces essais.
 - **ERP** a réussi deux parcours sur une version précédente. Une fiche et ses deux dossiers ont été retrouvés après redémarrage. La facture est restée en brouillon. L’export du PDF et la conservation d’un acompte après réparation restent à démontrer.
 - **Law Harness** reste à vérifier avec deux comptes distincts pour la demande et la revue d’un mandat. Il reste aussi à vérifier le retrait effectif des droits.
 - **Studio et RAG** attendent les essais d’installation et les contrôles fonctionnels sur Windows.
@@ -27,17 +28,18 @@ En développement, les deux sélecteurs proposés ont trouvé la fiche attendue 
 
 ## Actions en cours à l’instant T
 
-Les contrôles préparatoires de facturation et de réparation de l’ERP sont terminés. Aucun essai Windows interactif en cours. La prochaine étape est de rouvrir le bureau de recette pour exporter le brouillon existant sans l’émettre ni le dupliquer.
+Les 39 tests techniques du contrôle de distribution ont réussi. Aucun essai Windows interactif en cours. Le bureau de recette reste nécessaire pour exporter le brouillon existant sans l’émettre ni le dupliquer.
 
 ## Accès distant Tailscale PC 32 Go
 
-En attente PC 32 Go / téléphone. La connexion depuis un autre réseau et le refus lorsque le réseau privé est désactivé restent à constater. Les paramètres du réseau et les preuves techniques demeurent privés.
+Les contrôles hors ligne des règles d’accès ont réussi. En attente PC 32 Go / téléphone pour vérifier la connexion depuis un autre réseau, puis le refus lorsque le réseau privé est désactivé. Les paramètres du réseau et les preuves techniques demeurent privés.
 
 ## Décisions ou actions attendues
 
 - Prévoir une session Windows de recette pour la reprise du brouillon et les essais des quatre applications.
 - Confirmer le scénario de revue du mandat entre comptes distincts.
 - Prévoir un téléphone sur un réseau différent pour la recette à distance.
+- Confirmer le tag `rag-v1.0.30-rc1` correspondant à la version compilée. Le contrôle de publication refuse `rag-v1.0.7-rc1` pour ce fichier.
 
 ## Backlog post-livraison
 
