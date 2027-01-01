@@ -1,6 +1,6 @@
 # Actelyo · Suivi des préversions
 
-Mise à jour le 1er janvier 2027 à 14 h 21, heure de Paris.
+Mise à jour le 1er janvier 2027 à 17 h 42, heure de Paris.
 
 **Canal public de préversion temporaire. Signature optionnelle.** La vente passera par le portail client Actelyo avec licence et téléchargement privé.
 
@@ -21,9 +21,13 @@ Seule l’application Android est disponible en préversion publique. Les compte
 - **Law Harness** reste à vérifier avec deux comptes distincts pour la demande et la revue d’un mandat. Il reste aussi à vérifier le retrait effectif des droits.
 - **Studio et RAG** attendent les essais d’installation et les contrôles fonctionnels sur Windows.
 
+## Facturation et actes de sociétés
+
+En développement, les deux sélecteurs proposés ont trouvé la fiche attendue pour les 30 mêmes demandes. Les installateurs ne contiennent pas ces modifications. **Aucun des 120 essais autonomes** prévus dans les dix juridictions n’a encore été validé dans les applications installées. La conformité juridique reste à vérifier.
+
 ## Actions en cours à l’instant T
 
-Les contrôles préparatoires de facturation, de réparation et de réinstallation de l’ERP sont terminés. Aucun essai Windows interactif en cours. Les quatre produits Windows restent en attente de qualification.
+Les contrôles préparatoires de facturation et de réparation de l’ERP sont terminés. Aucun essai Windows interactif en cours. La prochaine étape est de rouvrir le bureau de recette pour exporter le brouillon existant sans l’émettre ni le dupliquer.
 
 ## Accès distant Tailscale PC 32 Go
 
